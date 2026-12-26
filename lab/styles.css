@@ -167,6 +167,9 @@ a {
     max-width: 1100px;
     margin: auto;
 }
+#research {
+    max-width: 1250px;
+}
 
 .content h2 {
     font-size: 2.3rem;
@@ -181,15 +184,15 @@ a {
 ================================= */
 .research-cards {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
     margin-top: 40px;
 }
 .research-card {
     position: relative;   /* ADD THIS */
     background: #ffffff;
     border-radius: 14px;
-    padding: 22px;
+    padding: 16px;
     border: 1px solid #e6ecf5;
     transition: all 0.3s ease;
     text-align: center;

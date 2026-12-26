@@ -6,115 +6,296 @@
   <title>Publications | AIS Lab</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
- 
 
+<body>
+
+  <!-- ================= NAVBAR ================= -->
   <nav class="navbar">
     <div class="nav-container">
-  
+
       <!-- Left Side: IITM Logo + AIS Lab -->
       <div class="nav-brand">
         <img src="../files/logo.png" alt="IITM Logo" class="nav-logo">
         <span class="lab-name">AIS Lab</span>
       </div>
-  
+
       <!-- Right Side Links -->
       <ul class="nav-links">
         <li><a href="home.html">Home</a></li>
         <li><a href="people.html">People</a></li>
         <li><a href="projects.html">Projects</a></li>
-        <li><a href="publications.html" class="active">Publications</a></li>
+        <li>
+          <a href="publications.html" class="active">Publications</a>
+        </li>
         <li><a href="announcements.html">Announcements</a></li>
       </ul>
-  
+
     </div>
   </nav>
 
-<main class="publications-main">
-  <section class="publications-section">
 
-    <h2 class="section-title">Lab Publications</h2>
+  <!-- ================= PUBLICATIONS ================= -->
+  <main class="publications-main">
+    <section class="publications-section">
 
-    <!-- Publication 5 -->
-    <div class="publication-item">
-      <div class="publication-image">
-        <img src="../files/flow_diffusion_ODE.png" alt="Sampling Paper">
-      </div>
-      <div class="publication-content">
-        <h3>CAB: Accelerating Flow and Diffusion Sampling via Rectification and Corrected Adams-Bashforth</h3>
-        <p class="authors">Anuska Roy, Pravin Nair.</p>
-        <p class="venue">arxiv, 2026.</p>
-        <div class="pub-links">
-          <a href="https://arxiv.org/pdf/2605.167368" target="_blank" rel="noopener">[arXiv]</a>
+      <h2 class="section-title">Lab Publications</h2>
+
+
+      <!-- Publication 1: LoSpAttn | arXiv 2026 -->
+      <div class="publication-item">
+
+        <div class="publication-image">
+          <img src="../files/attention.jpeg" alt="LoSpAttn Paper">
+        </div>
+
+        <div class="publication-content">
+
+          <h3>
+            LoSpAttn: Fast Training-Free Hybrid Attention for
+            Vision and Diffusion Transformers
+          </h3>
+
+          <p class="authors">
+            J Karthik Palaniappan, Akshay Kiran Jose,
+            Anvitha Vinod, and Pravin Nair.
+          </p>
+
+          <p class="venue">
+            arXiv, 2026.
+          </p>
+
+          <div class="pub-links">
+
+            <a href="https://arxiv.org/pdf/2611.39521"
+               target="_blank" rel="noopener noreferrer">
+              [arXiv]
+            </a>
+
+            <a href="https://github.com/J-Karthik-palaniappan/LospAttn"
+               target="_blank" rel="noopener noreferrer">
+              [Code]
+            </a>
+
+          </div>
+
         </div>
       </div>
-    </div>
-    
-    <!-- Publication 4 -->
-    <div class="publication-item">
-      <div class="publication-image">
-        <img src="../files/denoiser.png" alt="Denoiser Paper">
-      </div>
-      <div class="publication-content">
-        <h3>Provably Contractive and High-Quality Denoisers for Convergent Restoration</h3>
-        <p class="authors">Shubhi Shukla, Pravin Nair.</p>
-        <p class="venue">British Machine Vision Conference (BMVC), 2026.</p>
-        <div class="pub-links">
-          <a href="https://arxiv.org/abs/2603.26168" target="_blank" rel="noopener">[arXiv]</a>
+
+
+      <!-- Publication 2: CAB | NeurIPS 2026 -->
+      <div class="publication-item">
+
+        <div class="publication-image">
+          <img src="../files/flow_diffusion_ODE.png"
+               alt="Sampling Paper">
+        </div>
+
+        <div class="publication-content">
+
+          <h3>
+            CAB: Accelerating Flow and Diffusion Sampling via
+            Rectification and Corrected Adams-Bashforth
+          </h3>
+
+          <p class="authors">
+            Anuska Roy, Pravin Nair.
+          </p>
+
+          <p class="venue">
+            Conference on Neural Information Processing Systems
+            (NeurIPS), 2026 – Sydney, Australia.
+          </p>
+
+          <div class="pub-links">
+
+            <a href="https://arxiv.org/abs/2605.16736"
+               target="_blank" rel="noopener noreferrer">
+              [arXiv]
+            </a>
+
+            <a href="https://github.com/Anuska-Roy/CAB"
+               target="_blank" rel="noopener noreferrer">
+              [Code]
+            </a>
+
+            <a href="../files/IISC_presentation.pdf" download>
+              [Download IISc Presentation]
+            </a>
+
+          </div>
+
         </div>
       </div>
-    </div>
 
-    
-    <!-- Publication 1 -->
-    <div class="publication-item">
-      <div class="publication-image">
-        <img src="../files/softmax.png" alt="Softmax Paper">
-      </div>
-      <div class="publication-content">
-        <h3>Softmax is 1/2-Lipschitz: A tight bound across all ℓp norms</h3>
-        <p class="authors">Pravin Nair.</p>
-        <p class="venue">Transactions on Machine Learning Research (TMLR), 2025.</p>
-        <div class="pub-links">
-          <a href="https://arxiv.org/abs/2510.23012" target="_blank" rel="noopener">[arXiv]</a>
+
+      <!-- Publication 3: Contractive Denoisers | BMVC 2026 ORAL -->
+      <div class="publication-item">
+
+        <div class="publication-image">
+          <img src="../files/denoiser.png" alt="Denoiser Paper">
+        </div>
+
+        <div class="publication-content">
+
+          <h3>
+            Provably Contractive and High-Quality Denoisers
+            for Convergent Restoration
+          </h3>
+
+          <p class="authors">
+            Shubhi Shukla, Pravin Nair.
+          </p>
+
+          <p class="venue">
+            British Machine Vision Conference (BMVC), 2026
+            <strong>(Oral)</strong> – Lancaster, UK.
+          </p>
+
+          <div class="pub-links">
+
+            <a href="https://arxiv.org/abs/2603.26168"
+               target="_blank" rel="noopener noreferrer">
+              [arXiv]
+            </a>
+
+            <a href="https://github.com/SHUBHI1553/Contractive-Denoisers"
+               target="_blank" rel="noopener noreferrer">
+              [Code]
+            </a>
+
+            <a href="../files/ISI_presentation.pdf" download>
+              [Download ISI Presentation]
+            </a>
+
+          </div>
+
         </div>
       </div>
-    </div>
 
-    <!-- Publication 2 -->
-    <div class="publication-item">
-      <div class="publication-image">
-        <img src="../files/attention.png" alt="Linear Attention Paper">
-      </div>
-      <div class="publication-content">
-        <h3>Plug-and-Play Linear Attention for Pre-trained Image and Video Restoration Models</h3>
-        <p class="authors">Srinivasan Kidambi, and Pravin Nair.</p>
-        <p class="venue">arXiv, 2025.</p>
-        <div class="pub-links">
-          <a href="https://arxiv.org/abs/2506.08520" target="_blank" rel="noopener">[arXiv]</a>
+
+      <!-- Publication 4: Softmax | TMLR 2025 -->
+      <div class="publication-item">
+
+        <div class="publication-image">
+          <img src="../files/softmax.png" alt="Softmax Paper">
+        </div>
+
+        <div class="publication-content">
+
+          <h3>
+            Softmax is 1/2-Lipschitz: A Tight Bound Across
+            All ℓ<sub>p</sub> Norms
+          </h3>
+
+          <p class="authors">
+            Pravin Nair.
+          </p>
+
+          <p class="venue">
+            Transactions on Machine Learning Research (TMLR), 2025.
+          </p>
+
+          <div class="pub-links">
+
+            <a href="https://arxiv.org/abs/2510.23012"
+               target="_blank" rel="noopener noreferrer">
+              [arXiv]
+            </a>
+
+            <a href="https://github.com/pravin1390/lipschitz_softmax"
+               target="_blank" rel="noopener noreferrer">
+              [Code]
+            </a>
+
+          </div>
+
         </div>
       </div>
-    </div>
 
-    <!-- Publication 3 -->
-    <div class="publication-item">
-      <div class="publication-image">
-        <img src="../files/deepfake.png" alt="Deepfake Paper">
-      </div>
-      <div class="publication-content">
-        <h3>Detecting Localized Deepfake Manipulations Using Action Unit-Guided Video Representations</h3>
-        <p class="authors">Tharun Anand, Siva Sankar, and Pravin Nair.</p>
-        <p class="venue">IEEE/CVF Computer Vision and Pattern Recognition (CVPR) Workshops, 2025.</p>
-        <div class="pub-links">
-          <a href="https://arxiv.org/abs/2503.22121" target="_blank" rel="noopener">[arXiv]</a>
+
+      <!-- Publication 5: Linear Attention | arXiv 2025 -->
+      <div class="publication-item">
+
+        <div class="publication-image">
+          <img src="../files/attention.png"
+               alt="Linear Attention Paper">
+        </div>
+
+        <div class="publication-content">
+
+          <h3>
+            Plug-and-Play Linear Attention for Pre-trained
+            Image and Video Restoration Models
+          </h3>
+
+          <p class="authors">
+            Srinivasan Kidambi, and Pravin Nair.
+          </p>
+
+          <p class="venue">
+            arXiv, 2025.
+          </p>
+
+          <div class="pub-links">
+
+            <a href="https://arxiv.org/abs/2506.08520"
+               target="_blank" rel="noopener noreferrer">
+              [arXiv]
+            </a>
+
+          </div>
+
         </div>
       </div>
-    </div>
 
-  </section>
-</main>
+
+      <!-- Publication 6: Deepfake Detection | CVPR Workshops 2025 -->
+      <div class="publication-item">
+
+        <div class="publication-image">
+          <img src="../files/deepfake.png" alt="Deepfake Paper">
+        </div>
+
+        <div class="publication-content">
+
+          <h3>
+            Detecting Localized Deepfake Manipulations Using
+            Action Unit-Guided Video Representations
+          </h3>
+
+          <p class="authors">
+            Tharun Anand, Siva Sankar, and Pravin Nair.
+          </p>
+
+          <p class="venue">
+            IEEE/CVF Computer Vision and Pattern Recognition
+            (CVPR) Workshops, 2025.
+          </p>
+
+          <div class="pub-links">
+
+            <a href="https://arxiv.org/abs/2503.22121"
+               target="_blank" rel="noopener noreferrer">
+              [arXiv]
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+
+
+    </section>
+  </main>
+
+
+  <!-- ================= FOOTER ================= -->
   <footer class="footer">
-    <p>&copy; 2025 Algorithms for Imaging Sciences Lab. All rights reserved.</p>
+    <p>
+      &copy; 2026 Algorithms for Imaging Sciences Lab.
+      All rights reserved.
+    </p>
   </footer>
+
 </body>
 </html>
